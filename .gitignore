@@ -1,0 +1,34 @@
+node_modules
+.next
+.env.local
+*.local
+
+# Next.js build/output
+.next/
+out/
+
+# Dependencies
+node_modules/
+p-lock/
+
+# Environment variables
+.env.local
+
+# Next.js specific
+/.next/
+/out/
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.build.*/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
